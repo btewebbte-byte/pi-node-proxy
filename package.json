@@ -1,0 +1,9 @@
+{
+  "name": "pi-node-proxy",
+  "version": "1.0.0",
+  "description": "Pi Network Node Proxy for Vercel",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}

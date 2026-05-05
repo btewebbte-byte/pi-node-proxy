@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/api/health", "dest": "/api/health.js" },
+    { "src": "/api/proxy(.*)", "dest": "/api/proxy.js" },
+    { "src": "/api/pi(.*)", "dest": "/api/pi.js" }
+  ]
+}
